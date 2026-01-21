@@ -1,0 +1,13 @@
+[package]
+name = "sui_pass"
+edition = "2024"         # edition = "legacy" to use legacy (pre-2024) Move
+# license = ""           # e.g., "MIT", "GPL", "Apache 2.0"
+# authors = ["..."]      # e.g., ["Joe Smith (joesmith@noemail.com)", "John Snow (johnsnow@noemail.com)"]
+
+[dependencies]
+
+[addresses]
+sui_pass="0x60e6c89e83d926ed78dab2a98a1ced66a00ed558709fcd57c3b221b4b4562358"
+
+# Read more about the package management system options:
+# https://docs.sui.io/guides/developer/sui-101/move-package-management
